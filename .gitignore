@@ -1,0 +1,27 @@
+# Entorno de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Datos de nómina: nunca se suben (RFCs, montos, trabajadores)
+*.[pP][dD][fF]
+*.[xX][lL][sS]
+*.[xX][lL][sS][xXmMbB]
+*.[cC][sS][vV]
+*.[tT][sS][vV]
+*.[xX][mM][lL]
+*.[zZ][iI][pP]
+*.[sS][uU][aA]
+*.[tT][xX][tT]
+!requirements.txt
+[cC][aA][tT][aA][lL][oO][gG][oO]*
+[oO][mM][iI][tT][iI][rR]*
+*[rR][eE][sS][pP][aA][lL][dD][oO]*
+
+# Configuración local y secretos
+.env
+.env.*
+
+# Sistema
+.DS_Store
